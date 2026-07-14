@@ -1,0 +1,6 @@
+kaogujia-scraper/
+├── manifest.json
+├── popup.html
+├── popup.js
+├── content.js
+└── icon.png (可以随便放一个16x16的图片)

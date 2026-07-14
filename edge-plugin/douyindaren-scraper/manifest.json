@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "抖店达人广场采集器",
+  "version": "1.0",
+  "permissions": ["activeTab", "downloads"],
+  "host_permissions": ["https://buyin.jinritemai.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png"
+    }
+  },
+  "content_scripts": [{
+    "matches": ["https://buyin.jinritemai.com/*"],
+    "js": ["content.js"],
+    "run_at": "document_end"
+  }]
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { width: 280px; padding: 16px; font-family: system-ui; }
+    h3 { margin: 0 0 12px 0; font-size: 16px; }
+    button { 
+      width: 100%; padding: 10px; margin: 8px 0; 
+      border: none; border-radius: 6px; cursor: pointer;
+      font-size: 14px;
+    }
+    #collectBtn { background: #1677ff; color: white; }
+    #collectBtn:hover { background: #4096ff; }
+    #status { margin-top: 12px; font-size: 13px; color: #666; }
+    .success { color: #52c41a; }
+    .error { color: #ff4d4f; }
+  </style>
+</head>
+<body>
+  <h3>🔍 抖店达人广场采集</h3>
+  <button id="collectBtn">一键采集当前页</button>
+  <div id="status">准备就绪</div>
+  <script src="popup.js"></script>
+</body>
+</html>
